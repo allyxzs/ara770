@@ -1,0 +1,17 @@
+{
+  "revisao": "a1b2c3d (main)",
+  "prune": true,
+  "desejado": [
+    {"tipo": "Namespace", "nome": "loja", "spec": {"rotulo": "producao"}},
+    {"tipo": "ConfigMap", "nome": "loja/config", "spec": {"tema": "claro", "limite": 100}},
+    {"tipo": "Deployment", "nome": "loja/api", "spec": {"replicas": 3, "imagem": "api:1.5.0"}},
+    {"tipo": "Deployment", "nome": "loja/worker", "spec": {"replicas": 2, "imagem": "worker:1.5.0"}},
+    {"tipo": "Service", "nome": "loja/api", "spec": {"porta": 80}}
+  ],
+  "atual": [
+    {"tipo": "Namespace", "nome": "loja", "spec": {"rotulo": "producao"}},
+    {"tipo": "ConfigMap", "nome": "loja/config", "spec": {"tema": "escuro", "limite": 100}},
+    {"tipo": "Deployment", "nome": "loja/api", "spec": {"replicas": 2, "imagem": "api:1.4.2"}},
+    {"tipo": "Service", "nome": "loja/api", "spec": {"porta": 80}}
+  ]
+}
